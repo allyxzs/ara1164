@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640">
+<rect width="720" height="640" fill="#0b0e24"/>
+<text x="36" y="52" fill="#7c8cff" font-family="sans-serif" font-size="28" font-weight="700">ARA 1164 - Pregnancy Plan (demo)</text>
+<text x="36" y="112" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 12</text>
+<rect x="150" y="90" width="210" height="30" rx="10" fill="#7c8cff"/>
+<text x="372" y="112" fill="#b388ff" font-family="sans-serif" font-size="18">15 min</text>
+<text x="36" y="176" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 13</text>
+<rect x="150" y="154" width="238" height="30" rx="10" fill="#7c8cff"/>
+<text x="400" y="176" fill="#b388ff" font-family="sans-serif" font-size="18">17 min</text>
+<text x="36" y="240" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 14</text>
+<rect x="150" y="218" width="252" height="30" rx="10" fill="#7c8cff"/>
+<text x="414" y="240" fill="#b388ff" font-family="sans-serif" font-size="18">18 min</text>
+<text x="36" y="304" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 15</text>
+<rect x="150" y="282" width="280" height="30" rx="10" fill="#7c8cff"/>
+<text x="442" y="304" fill="#b388ff" font-family="sans-serif" font-size="18">20 min</text>
+<text x="36" y="368" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 16</text>
+<rect x="150" y="346" width="308" height="30" rx="10" fill="#7c8cff"/>
+<text x="470" y="368" fill="#b388ff" font-family="sans-serif" font-size="18">22 min</text>
+<text x="36" y="432" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 17</text>
+<rect x="150" y="410" width="336" height="30" rx="10" fill="#7c8cff"/>
+<text x="498" y="432" fill="#b388ff" font-family="sans-serif" font-size="18">24 min</text>
+<text x="36" y="496" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 18</text>
+<rect x="150" y="474" width="378" height="30" rx="10" fill="#7c8cff"/>
+<text x="540" y="496" fill="#b388ff" font-family="sans-serif" font-size="18">27 min</text>
+<text x="36" y="560" fill="#f4f6fb" font-family="sans-serif" font-size="18">Week 19</text>
+<rect x="150" y="538" width="406" height="30" rx="10" fill="#7c8cff"/>
+<text x="568" y="560" fill="#b388ff" font-family="sans-serif" font-size="18">29 min</text>
+</svg>
